@@ -1,4 +1,6 @@
 # fastfetch-config-generator
+Original idea by @amikeals: https://gist.github.com/amikaels/1c426ed87da8e68d129e38e13f5b6b37
+
 This script builds a fastfetch configuration using a gradient sampled from the current wallpaper. It includes functionality to detect the KDE Plasma wallpaper, extract gradient stops, and generate a JSON configuration file.
 
 It includes ASCII art specifically for OpenSUSE Tumbleweed, as that is the distribution that I use but you can easily change that art for what you want yourself by editing lines 178-185 to insert your own logo.
