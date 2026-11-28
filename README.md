@@ -28,3 +28,6 @@ python3 build-config-auto.py ~/.config/fastfetch/config.jsonc
 
 Specify the wallpaper:
 python3 build-config-auto.py --wallpaper <path>/<to>/<wallpaper-file> ~/.config/fastfetch/config.jsonc
+
+## DISCLAIMER
+opencode was used to help with this script. If you have some moral objections against the use of AI, you are free to move along. This was created for my personal use and published because someone else might find it useful. It is not advertised, monetized, or whatever. Just shared in case someone might find it useful too.
