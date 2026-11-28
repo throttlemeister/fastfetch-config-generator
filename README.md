@@ -6,10 +6,12 @@ It includes ASCII art specifically for OpenSUSE Tumbleweed, as that is the distr
 ## Examples / screenshots
 Example one:
 <img width="712" height="462" alt="Screenshot_20261128_142508" src="https://github.com/user-attachments/assets/b0f46e0f-e2ab-47fb-8efc-db64276efe48" />
+
 Based of the KDE 6.8 default wallpaper
 
 Exmple two:
 <img width="712" height="461" alt="Screenshot_20261128_142558" src="https://github.com/user-attachments/assets/b99c6df5-9118-4abd-8b7c-79da5b941c3c" />
+
 Based of a wallpaper with predominantly green hues.
 
 ## Usage
