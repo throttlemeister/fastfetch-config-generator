@@ -328,7 +328,6 @@ def build_config(stops, theme_name):
         ("󰑭  memory  ", {"type": "memory", "format": f"{{percentage-bar}}  {{percentage}}  {{##{SLATE[1:]}}}{{used}} / {{total}}"}),
         ("  root    ", {"type": "disk", "folders": "/", "format": f"{{size-percentage-bar}}  {{size-percentage}}  {{##{SLATE[1:]}}}{{size-used}} / {{size-total}}"}),
         ("  home    ", {"type": "disk", "folders": "/home", "format": f"{{size-percentage-bar}}  {{size-percentage}}  {{##{SLATE[1:]}}}{{size-used}} / {{size-total}}"}),
-        ("  games   ", {"type": "disk", "folders": "/home/throttlemeister/games", "format": f"{{size-percentage-bar}}  {{size-percentage}}  {{##{SLATE[1:]}}}{{size-used}} / {{size-total}}"}),
         ("  wifi    ", {"type": "wifi", "key": "", "format": "{ssid}"}),
         ("󰩟  lan     ", {"type": "localip", "key": "", "compact": True}),
         ("󰩟  wan     ", {"type": "publicip", "key": "", "keyColor": "", "timeout": 1000}),
