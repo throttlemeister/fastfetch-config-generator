@@ -1,4 +1,3 @@
-<img width="712" height="462" alt="Screenshot_20261128_142508" src="https://github.com/user-attachments/assets/7c3524e5-ff52-4604-bf75-62e9960ea696" />
 # fastfetch-config-generator
 This script builds a fastfetch configuration using a gradient sampled from the current wallpaper. It includes functionality to detect the KDE Plasma wallpaper, extract gradient stops, and generate a JSON configuration file.
 
