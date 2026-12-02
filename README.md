@@ -32,7 +32,10 @@ Specify the wallpaper:
 python3 build-config-auto.py --wallpaper \<path\>/\<to\>/\<wallpaper-file\> ~/.config/fastfetch/config.jsonc
 
 ## Updates
-20261202 - Cleaned up the disk section and made it independent of system and removed all references to hard paths and refactored formatting of disk section
+20261202 - Cleaned up the disk section and made it independent of system and removed all references to hard paths and refactored formatting of disk section:
+
+<img width="990" height="501" alt="Screenshot_20261202_123603" src="https://github.com/user-attachments/assets/8ab853a5-4596-4be6-94f5-5c1b0ef1ca36" />
+
 
 ## DISCLAIMER
 opencode was used to help with this script. If you have some moral objections against the use of AI, you are free to move along. This was created for my personal use and published because someone else might find it useful. It is not advertised, monetized, or whatever. Just shared in case someone might find it useful too.
