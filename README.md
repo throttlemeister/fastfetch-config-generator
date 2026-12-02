@@ -33,6 +33,7 @@ python3 build-config-auto.py --wallpaper \<path\>/\<to\>/\<wallpaper-file\> ~/.c
 
 ## Updates
 20261202 - Cleaned up the disk section and made it independent of system and removed all references to hard paths
+
          - Refactored formatting of disk section
 
 ## DISCLAIMER
